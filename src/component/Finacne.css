@@ -1,0 +1,43 @@
+.financing{
+background: #fff;
+  height: 100vh;
+  padding: 50px 0px;
+}
+
+.xcontent{
+        max-width: 1000px;
+    margin: 0 auto;
+}
+.dst-header h1{
+    color:red;
+        border-bottom: 2px solid red;
+    margin-bottom: 20px;
+}
+
+.dst-content p{
+    color: black;
+       margin-bottom: 20px;
+}
+.dst-content h3{
+color: red;
+font-size: 20px;
+padding-bottom: 15px;
+
+}
+
+.lead-button{
+    max-width: 300px;
+        display: block;
+    margin: 0 auto;
+    text-transform: uppercase;
+    font-family: 'Poppins','Roboto Condensed',Helvetica,Arial,sans-serif;
+    font-size: 18px;
+    padding-top: 15px;
+    padding-right: 30px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    text-decoration: none;
+    text-align: center;
+    background-color: #ed1f24;
+    color: #ffffff;
+}
